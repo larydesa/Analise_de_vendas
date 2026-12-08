@@ -36,7 +36,6 @@ O projeto foi desenvolvido como parte do meu aprendizado em Análise e Desenvolv
 
 O dashboard foi desenvolvido no Power BI com cartões de indicadores, gráficos de análise e filtros interativos, permitindo explorar os dados de maneira visual e dinâmica.
 
-![Dashboard de Análise de Vendas](03_POWER_BI/Dashboard.png)
 
 ## 🗂️ Estrutura do repositório
 
